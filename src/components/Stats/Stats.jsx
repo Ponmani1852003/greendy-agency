@@ -14,7 +14,7 @@ export default function Stats() {
         <h2 className="text-white text-center text-2xl md:text-3xl  mb-10">
           The proofs is in the numbers
         </h2>
-        <div className="grid grid-cols-1 lg:grid-cols-2 md:grid-cols-4 gap-8 text-center ">
+        <div className="grid grid-cols-1 lg:grid-cols-4 md:grid-cols-4 gap-8 text-center ">
           {stats.map((s) => (
             <div key={s.label}>
               <div className="flex text-white items-center justify-center gap-1 text-brand-text text-2xl md:text-4xl  mb-2">

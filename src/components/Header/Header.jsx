@@ -45,7 +45,12 @@ export default function Header({ theme, toggleTheme }) {
       <header className="w-full bg-brand-bg/95 backdrop-blur sticky top-0 z-50 border-b border-brand-border">
         <div className="section-container flex items-center justify-between py-5">
           <a href="#top" onClick={(e) => scrollTo(e, '#top')} className="flex items-center gap-2">
-            <img src="/logo.png" alt="Greendy logo" className="h-9 w-auto" />
+            <div className="flex items-center">
+              <div className="bg-green-600 w-[60px] h-9 px-7 flex items-center rounded-sm">
+                <span className=" text-lg leading-none -ml-[2px] text-gray-900 dark:text-white">LOG</span>
+                <span className=" text-lg leading-none -ml-[2px] text-gray-900 dark:text-white">O</span>
+              </div>
+            </div>
           </a>
 
           <nav className="hidden lg:flex items-center gap-8 text-sm font-medium text-brand-text/80">
@@ -105,7 +110,7 @@ export default function Header({ theme, toggleTheme }) {
           <button
             type="button"
             onClick={() => setModalOpen(true)}
-            className="hidden lg:inline-flex items-center bg-brand-green text-xs xl:text-sm px-4 xl:px-5 py-2.5 xl:py-3 whitespace-nowrap hover:bg-brand-greenDark transition-colors"
+            className="hidden lg:inline-flex text-white items-center bg-brand-green text-xs xl:text-sm px-4 xl:px-5 py-2.5 xl:py-3 whitespace-nowrap hover:bg-brand-greenDark transition-colors"
           >
             Get you free website review
             <img src="/right arrow.png" alt="" className="ml-3 xl:ml-5 w-4 h-4 xl:w-auto xl:h-auto" />
@@ -130,7 +135,7 @@ export default function Header({ theme, toggleTheme }) {
             {navLinks.map((link) =>
               link.dropdown ? (
                 <div key={link.label}>
-                  <div className="flex items-center ">
+                  <div className="flex items-center justify-between">
                     <a
                       href={link.href}
                       onClick={(e) => scrollTo(e, link.href)}
@@ -142,7 +147,7 @@ export default function Header({ theme, toggleTheme }) {
                       type="button"
                       onClick={() => setMobileWhatWeDoOpen((v) => !v)}
                       aria-label="Toggle what we do menu"
-                      className="text-white ml-4"
+                      className="text-white"
                     >
                       <ChevronDown size={18} className={mobileChevronClass} />
                     </button>
