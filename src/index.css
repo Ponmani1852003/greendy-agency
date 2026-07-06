@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* White theme (used on /white) */
+:root {
+  --color-bg: 255 255 255;
+  --color-surface: 245 250 248;
+  --color-surface-2: 233 248 241;
+  --color-border: 229 231 235;
+  --color-text: 14 26 38;
+  --color-muted: 107 114 128;
+  --color-green: 15 183 125;
+  --color-green-dark: 10 154 103;
+}
+
+/* Dark theme (used on /dark) — applied when <html> has class="dark" */
+.dark {
+  --color-bg: 11 20 28;
+  --color-surface: 18 29 39;
+  --color-surface-2: 24 37 49;
+  --color-border: 35 50 64;
+  --color-text: 231 236 239;
+  --color-muted: 139 154 166;
+  --color-green: 18 209 142;
+  --color-green-dark: 14 169 116;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', system-ui, sans-serif;
+  background-color: rgb(var(--color-bg));
+  color: rgb(var(--color-text));
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.section-container {
+  @apply max-w-content mx-auto px-6 md:px-10;
+}
+
+.section-anchor {
+  scroll-margin-top: 88px;
+}
+
+.check-item {
+  @apply flex items-start gap-3;
+}
+
+.check-icon {
+  @apply flex-shrink-0 w-6 h-6 rounded-full bg-brand-green/10 text-brand-green flex items-center justify-center border border-brand-green/30;
+}
+
+.card {
+  @apply bg-brand-surface border border-brand-border rounded-2xl;
+}
+:root {
+  --color-bg: 255 255 255;
+  --color-surface: 245 250 248;
+  --color-surface-2: 233 248 241;
+  --color-border: 229 231 235;
+  --color-text: 0 0 0;
+  --color-muted: 107 114 128;
+  --color-green: 15 183 125;
+  --color-green-dark: 10 154 103;
+}
+
+.dark {
+  --color-bg: 11 20 28;
+  --color-surface: 18 29 39;
+  --color-surface-2: 24 37 49;
+  --color-border: 35 50 64;
+  --color-text: 255 255 255;
+  --color-muted: 139 154 166;
+  --color-green: 18 209 142;
+  --color-green-dark: 14 169 116;
+}
